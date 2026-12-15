@@ -29,7 +29,7 @@ export const VOICE_QUERIES = [
  * SEO configuration and JSON-LD structured data helpers.
  */
 export const seoConfig = {
-  title: "Samir Shaikh — Full-Stack Engineer & AI Systems Architect",
+  title: "Samir Shaikh - Full-Stack Engineer & AI Systems Architect",
   description:
     "I build software that solves real problems. Full-Stack Engineer focused on backend systems, application architecture, and AI-powered products.",
   ogImage: "/logo.png",
