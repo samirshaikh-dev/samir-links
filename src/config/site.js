@@ -17,9 +17,6 @@ export const siteConfig = {
     initials: "S",
     title: "AI Backend Engineer & Full Stack Developer",
     valueProposition: "I build AI agents, RAG systems and scalable backends.",
-    proofLine: "3 production systems shipped",
-    avatar: "/images/avatar.svg",
-    avatarAlt: "Samir Shaikh",
     availability: {
       enabled: true,
       label: "Available for projects",
@@ -27,6 +24,8 @@ export const siteConfig = {
   },
 
   primaryCta: {
+    eyebrow: "Start a project",
+    note: "Fastest reply on WhatsApp",
     label: "Let's talk on WhatsApp",
     url: WHATSAPP_CTA_URL,
     icon: "whatsapp",
@@ -48,6 +47,7 @@ export const siteConfig = {
     {
       id: "portfolio",
       label: "Portfolio",
+      subtitle: "Case studies & work",
       url: "https://samir-portfolio-dev.vercel.app",
       icon: "globe",
       visible: true,
@@ -55,6 +55,7 @@ export const siteConfig = {
     {
       id: "resume",
       label: "Résumé",
+      subtitle: "Experience & stack",
       url: "https://samir-portfolio-dev.vercel.app/resume",
       icon: "file-text",
       visible: true,
@@ -67,6 +68,7 @@ export const siteConfig = {
       {
         id: "linkedin",
         label: "LinkedIn",
+        description: "/in/samirshaikh-dev",
         url: "https://www.linkedin.com/in/samirshaikh-dev/",
         icon: "linkedin",
         visible: true,
@@ -74,6 +76,7 @@ export const siteConfig = {
       {
         id: "github",
         label: "GitHub",
+        description: "@samirshaikh-dev",
         url: "https://github.com/samirshaikh-dev",
         icon: "github",
         visible: true,
@@ -81,6 +84,7 @@ export const siteConfig = {
       {
         id: "blog",
         label: "Blog",
+        description: "Engineering notes",
         url: "https://samir-portfolio-dev.vercel.app/blog",
         icon: "book-open",
         visible: true,
@@ -126,7 +130,7 @@ export const siteConfig = {
   seo: {
     title: "Samir Shaikh — AI Backend Engineer & Full Stack Developer",
     description:
-      "I build AI agents, RAG systems and scalable backends. Explore selected work, portfolio, and direct contact links.",
+      "I build AI agents, RAG systems and scalable backends. Explore my portfolio, résumé, and direct contact links.",
     ogImage: "/images/og-image.svg",
   },
 };

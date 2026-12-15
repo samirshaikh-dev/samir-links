@@ -10,7 +10,7 @@ import { siteConfig } from "@/config/site";
 export default function HomePage() {
   return (
     <>
-      <main className="mx-auto flex w-full max-w-[480px] flex-1 flex-col gap-6 px-5 pb-12 pt-10 sm:pt-14 md:pt-16">
+      <main className="mx-auto grid w-full max-w-[480px] flex-1 grid-cols-1 gap-3.5 px-5 pb-12 pt-8 sm:pt-12 md:max-w-[780px] md:grid-cols-6 md:pt-14">
         <ProfileHeader profile={siteConfig.profile} />
 
         <PrimaryCta cta={siteConfig.primaryCta} />
@@ -21,8 +21,7 @@ export default function HomePage() {
           id="more-links"
           title={siteConfig.moreLinks.title}
           items={siteConfig.moreLinks.items}
-          variant="slim"
-          delayMs={120}
+          delayMs={140}
         />
 
         <SocialRow socials={siteConfig.socials} />

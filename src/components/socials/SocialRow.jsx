@@ -8,8 +8,8 @@ export function SocialRow({ socials }) {
   return (
     <nav
       aria-label="Social links"
-      className="stagger-section flex justify-center"
-      style={{ animationDelay: "200ms" }}
+      className="stagger-section flex justify-center pt-1 md:col-span-6"
+      style={{ animationDelay: "180ms" }}
     >
       <ul className="flex items-center gap-3">
         {visibleSocials.map((social) => (

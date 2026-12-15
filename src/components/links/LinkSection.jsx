@@ -1,20 +1,14 @@
 import { getVisibleItems } from "@/lib/links";
 import { LinkCard } from "./LinkCard";
 
-export function LinkSection({
-  id,
-  title,
-  items,
-  variant = "card",
-  delayMs = 120,
-}) {
+export function LinkSection({ id, title, items, delayMs = 140 }) {
   const visibleItems = getVisibleItems(items);
   if (visibleItems.length === 0) return null;
 
   return (
     <section
       aria-labelledby={title ? `section-${id}` : undefined}
-      className="stagger-section"
+      className="stagger-section md:col-span-6"
       style={{ animationDelay: `${delayMs}ms` }}
     >
       {title ? (
@@ -25,10 +19,10 @@ export function LinkSection({
           {title}
         </h2>
       ) : null}
-      <ul className="flex flex-col gap-3">
+      <ul className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
         {visibleItems.map((link) => (
-          <li key={link.id}>
-            <LinkCard link={link} variant={variant} />
+          <li key={link.id} className="flex">
+            <LinkCard link={link} />
           </li>
         ))}
       </ul>
