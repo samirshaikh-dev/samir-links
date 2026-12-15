@@ -32,7 +32,7 @@
 | `--success` | `#22C55E` | Availability dot |
 
 Rules:
-- Gold accent is reserved for the primary CTA, Quote action, icon tiles, and hairline borders.
+- Gold accent is reserved for the primary CTA, Email action, icon tiles, and hairline borders.
 - Text contrast meets WCAG AA (4.5:1 or better) against both maroon glass and gold fills.
 - Glassmorphism depth uses `backdrop-filter: blur(16px) saturate(150%)`, dark maroon outer shadows, and subtle top-edge golden inner highlights (`inset 0 1px 0 rgba(255, 224, 150, 0.16)`).
 
@@ -87,7 +87,7 @@ Link cap: 7-8 total. Fewer choices get more clicks.
 
 **Availability pill:** `--accent-soft` or light green background, 13px text, pulsing green dot (static for reduced motion).
 
-**Sticky bottom action bar (`StickyFooter`):** fixed to the bottom on all screen sizes (`z-index: 50`), translucent maroon glass (`rgba(90, 15, 27, 0.82)`), `backdrop-filter: blur(16px) saturate(160%)`, champagne-gold top border, and three equal-width pill buttons (`Call`, `WhatsApp`, `Quote`) centred inside a `max-width: 480px` container. Body includes `110px + env(safe-area-inset-bottom)` bottom padding so content is never covered.
+**Sticky bottom action bar (`StickyFooter`):** fixed to the bottom on all screen sizes (`z-index: 50`), translucent maroon glass (`rgba(90, 15, 27, 0.82)`), `backdrop-filter: blur(16px) saturate(160%)`, champagne-gold top border, and three equal-width pill buttons (`Call`, `WhatsApp`, `Email`) centred inside a `max-width: 480px` container. Body includes `110px + env(safe-area-inset-bottom)` bottom padding so content is never covered.
 
 ## 7. Interaction and Motion
 

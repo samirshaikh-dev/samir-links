@@ -22,7 +22,7 @@ export function StickyFooter({ config }) {
             key={button.id}
             {...getLinkProps(button.url)}
             aria-label={button.ariaLabel || button.label}
-            className={`sticky-footer-btn${button.id === "quote" ? " sticky-footer-btn--gold" : ""}`}
+            className={`sticky-footer-btn${button.id === "email" ? " sticky-footer-btn--gold" : ""}`}
             style={{
               background: button.backgroundColor,
               borderColor: button.borderColor,
