@@ -199,8 +199,8 @@ button:focus-visible {
 
 .sticky-footer-inner {
   display: grid;
-  grid-template-columns: 1.45fr 1fr;
-  gap: 10px;
+  grid-template-columns: 1fr 1.45fr 1fr;
+  gap: 8px;
   max-width: 480px;
   margin-inline: auto;
 }

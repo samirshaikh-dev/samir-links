@@ -4,7 +4,7 @@
  */
 const WHATSAPP_NUMBER = "918320927182";
 const WHATSAPP_MESSAGE =
-  "Hi Samir, I found your link and I'd like to discuss a project.";
+  "Hey Samir! I came across your profile and would love to chat about a project.";
 const WHATSAPP_CTA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   WHATSAPP_MESSAGE
 )}`;
@@ -46,6 +46,17 @@ export const siteConfig = {
     backgroundColor: "rgba(42, 6, 13, 0.86)",
     borderColor: "rgba(226, 185, 75, 0.38)",
     buttons: [
+      {
+        id: "call",
+        label: "Call",
+        ariaLabel: "Call Samir Shaikh",
+        icon: "phone",
+        variant: "secondary",
+        backgroundColor: "rgba(90, 15, 27, 0.72)",
+        borderColor: "rgba(245, 208, 97, 0.45)",
+        textColor: "#FFF8EC",
+        url: `tel:+${WHATSAPP_NUMBER}`,
+      },
       {
         id: "whatsapp",
         label: "WhatsApp",
