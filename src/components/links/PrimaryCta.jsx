@@ -1,3 +1,4 @@
+import { TactileLink } from "@/components/motion/MotionReveal";
 import { SiteIcon } from "@/lib/icons";
 import { getLinkProps } from "@/lib/links";
 
@@ -28,16 +29,16 @@ export function PrimaryCta({ cta }) {
       </div>
 
       <div className="flex flex-col gap-2.5 sm:flex-row">
-        <a
+        <TactileLink
           {...primaryProps}
           className="cta-primary flex h-12 flex-1 items-center justify-center gap-2 rounded-[14px] bg-[var(--accent)] px-5 text-[15px] font-semibold text-[var(--accent-ink)]"
         >
           <SiteIcon name={cta.icon} className="h-[18px] w-[18px] shrink-0" />
           <span>{cta.label}</span>
-        </a>
+        </TactileLink>
 
         {cta.secondary && secondaryProps ? (
-          <a
+          <TactileLink
             {...secondaryProps}
             className="interactive-surface flex min-h-[48px] items-center justify-center gap-2 rounded-[14px] border border-[var(--line-ghost)] bg-transparent px-5 text-[14px] font-semibold text-[var(--ink)] hover:bg-[var(--surface)] sm:w-auto sm:min-w-[140px]"
           >
@@ -46,7 +47,7 @@ export function PrimaryCta({ cta }) {
               className="h-4 w-4 shrink-0 text-[var(--accent-hover)]"
             />
             <span>{cta.secondary.label}</span>
-          </a>
+          </TactileLink>
         ) : null}
       </div>
     </section>

@@ -1,7 +1,8 @@
+import { FadeUp, RevealItem, RevealList } from "@/components/motion/MotionReveal";
 import { getVisibleItems } from "@/lib/links";
 import { LinkCard } from "./LinkCard";
 
-export function LinkSection({ id, title, items }) {
+export function LinkSection({ id, title, items, delay = 0.34 }) {
   const visibleItems = getVisibleItems(items);
   if (visibleItems.length === 0) return null;
 
@@ -13,22 +14,27 @@ export function LinkSection({ id, title, items }) {
         : "sm:grid-cols-3";
 
   return (
-    <section aria-labelledby={title ? `section-${id}` : undefined}>
+    <section
+      aria-labelledby={title ? `section-${id}` : undefined}
+      className="md:col-span-6"
+    >
       {title ? (
-        <h2
-          id={`section-${id}`}
-          className="mb-3 text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--muted)] md:whitespace-nowrap"
-        >
-          {title}
-        </h2>
+        <FadeUp delay={delay - 0.04}>
+          <h2
+            id={`section-${id}`}
+            className="mb-3 text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--muted)] md:whitespace-nowrap"
+          >
+            {title}
+          </h2>
+        </FadeUp>
       ) : null}
-      <ul className={`grid grid-cols-1 gap-3.5 ${gridColsClass}`}>
+      <RevealList delay={delay} className={`grid grid-cols-1 gap-3.5 ${gridColsClass}`}>
         {visibleItems.map((link) => (
-          <li key={link.id} className="flex">
+          <RevealItem key={link.id} className="flex">
             <LinkCard link={link} />
-          </li>
+          </RevealItem>
         ))}
-      </ul>
+      </RevealList>
     </section>
   );
 }

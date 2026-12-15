@@ -17,19 +17,16 @@ export default function HomePage() {
         <PrimaryCta cta={siteConfig.primaryCta} />
       </FadeUp>
 
-      <FadeUp delay={0.1} className="md:col-span-6">
-        <QuickLinks links={siteConfig.quickLinks} />
-      </FadeUp>
+      <QuickLinks links={siteConfig.quickLinks} delay={0.12} />
 
-      <FadeUp delay={0.15} className="md:col-span-6">
-        <LinkSection
-          id="more-links"
-          title={siteConfig.moreLinks.title}
-          items={siteConfig.moreLinks.items}
-        />
-      </FadeUp>
+      <LinkSection
+        id="more-links"
+        title={siteConfig.moreLinks.title}
+        items={siteConfig.moreLinks.items}
+        delay={0.38}
+      />
 
-      <FadeUp delay={0.2} className="md:col-span-6">
+      <FadeUp delay={0.5} className="md:col-span-6">
         <Footer
           name={siteConfig.profile.name}
           location={siteConfig.footer?.location}
