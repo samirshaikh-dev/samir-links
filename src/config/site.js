@@ -23,7 +23,6 @@ export const siteConfig = {
 
   primaryCta: {
     prompt: "Have a project? Fastest reply on WhatsApp.",
-    responsePromise: "Usually replies within a few hours",
     label: "Let's talk on WhatsApp",
     url: WHATSAPP_CTA_URL,
     icon: "whatsapp",
@@ -115,14 +114,20 @@ export const siteConfig = {
   ],
 
   moreLinks: {
-    title: "Writing",
+    title: "More",
     items: [
       {
         id: "blog",
-        label: "Engineering Notes",
-        // description: "AI agents, RAG & backends",
+        label: "Blog",
         url: "https://samir-portfolio-dev.vercel.app/blog",
         icon: "book-open",
+        visible: true,
+      },
+      {
+        id: "instagram",
+        label: "Instagram",
+        url: "https://www.instagram.com/",
+        icon: "instagram",
         visible: true,
       },
     ],
@@ -160,6 +165,13 @@ export const siteConfig = {
       label: "Email",
       url: "mailto:shaikh.samir.work@gmail.com",
       icon: "email",
+      visible: true,
+    },
+    {
+      id: "instagram",
+      label: "Instagram",
+      url: "https://www.instagram.com/",
+      icon: "instagram",
       visible: true,
     },
   ],
