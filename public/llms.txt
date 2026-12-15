@@ -1,0 +1,20 @@
+# Samir Shaikh
+
+> Full-Stack Engineer focused on backend systems, application architecture, and AI-powered products. Based in India, working remotely worldwide.
+
+## Direct Contact
+- WhatsApp (fastest reply): https://wa.me/918320927182
+- Email: mailto:shaikh.samir.work@gmail.com
+
+## Verified Profiles & Work
+- [Portfolio](https://samir-portfolio-dev.vercel.app): Case studies and production engineering work.
+- [Résumé](https://drive.google.com/file/d/1XNNQZJmrzxvNIhsyFKMKOlQ96MTcQVnv/view?usp=drive_link): Experience, architecture background, and technical stack.
+- [GitHub](https://github.com/samirshaikh-dev): Open-source repositories and code.
+- [LinkedIn](https://www.linkedin.com/in/samirshaikh-dev/): Professional profile and work history.
+- [Blog](https://samir-portfolio-dev.vercel.app/blog): Writing on AI agents, RAG systems, and backend engineering.
+- [Instagram](https://www.instagram.com/): Social profile.
+
+## Core Capabilities
+- Custom backend systems and scalable APIs
+- Application architecture for startups and growing products
+- AI-powered products, AI agents, and RAG pipelines (Python, Next.js, LangGraph)

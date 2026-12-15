@@ -4,12 +4,12 @@ import { MotionProvider } from "@/components/motion/MotionReveal";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { siteConfig } from "@/config/site";
 import { buildSiteMetadata } from "@/lib/metadata";
-import { buildPersonJsonLd } from "@/lib/seo";
+import { buildSeoGraphJsonLd } from "@/lib/seo";
 
 export const metadata = buildSiteMetadata(siteConfig);
 
 export default function RootLayout({ children }) {
-  const jsonLd = buildPersonJsonLd(siteConfig);
+  const jsonLd = buildSeoGraphJsonLd(siteConfig);
 
   return (
     <html lang="en" className="h-full antialiased">

@@ -11,8 +11,22 @@ export function buildSiteMetadata(config) {
     ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
     title,
     description,
+    authors: [{ name: profile.name, ...(siteUrl ? { url: siteUrl } : {}) }],
+    creator: profile.name,
+    publisher: profile.name,
     ...(seo?.keywords?.length ? { keywords: seo.keywords } : {}),
     ...(seo?.verification ? { verification: seo.verification } : {}),
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
     icons: {
       icon: "/logo.png",
       shortcut: "/logo.png",

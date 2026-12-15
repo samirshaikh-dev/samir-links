@@ -29,7 +29,7 @@ export const VOICE_QUERIES = [
  * SEO configuration and JSON-LD structured data helpers.
  */
 export const seoConfig = {
-  title: "Samir Shaikh - Full-Stack Engineer & AI Systems Architect",
+  title: "Samir Shaikh — Full-Stack Engineer & AI Systems Architect",
   description:
     "I build software that solves real problems. Full-Stack Engineer focused on backend systems, application architecture, and AI-powered products.",
   ogImage: "/logo.png",
@@ -50,10 +50,16 @@ export const seoConfig = {
 };
 
 /**
- * Builds Schema.org Person JSON-LD from siteConfig.
+ * Builds connected Schema.org @graph JSON-LD (Person, WebSite, ProfilePage, Service)
+ * for search engines and AI answer engines (AEO/GEO).
  */
-export function buildPersonJsonLd(config) {
+export function buildSeoGraphJsonLd(config) {
   const { profile, siteUrl, quickLinks = [], moreLinks, primaryCta } = config;
+  const baseUrl = siteUrl || "";
+  const personId = `${baseUrl}/#person`;
+  const websiteId = `${baseUrl}/#website`;
+  const profilePageId = `${baseUrl}/#profilepage`;
+  const serviceId = `${baseUrl}/#service`;
 
   const sameAs = [
     ...quickLinks.filter((item) => item.visible && item.url).map((item) => item.url),
@@ -62,14 +68,68 @@ export function buildPersonJsonLd(config) {
       .map((item) => item.url),
   ];
 
+  const email = primaryCta?.secondary?.url?.replace("mailto:", "");
+
   return {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: profile.name,
-    url: siteUrl,
-    jobTitle: "Full-Stack Engineer",
-    description: profile.valueProposition || seoConfig.description,
-    email: primaryCta?.secondary?.url?.replace("mailto:", ""),
-    sameAs: Array.from(new Set(sameAs)),
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": personId,
+        name: profile.name,
+        ...(baseUrl ? { url: baseUrl } : {}),
+        ...(baseUrl ? { image: `${baseUrl}/logo.png` } : {}),
+        jobTitle: "Full-Stack Engineer",
+        description: profile.valueProposition || seoConfig.description,
+        ...(email ? { email } : {}),
+        knowsAbout: [
+          "Backend Systems",
+          "Application Architecture",
+          "AI-Powered Products",
+          "AI Agents",
+          "RAG Systems",
+          "Next.js",
+          "Python",
+        ],
+        homeLocation: {
+          "@type": "Place",
+          name: "India",
+        },
+        sameAs: Array.from(new Set(sameAs)),
+      },
+      {
+        "@type": "WebSite",
+        "@id": websiteId,
+        ...(baseUrl ? { url: baseUrl } : {}),
+        name: profile.name,
+        description: seoConfig.description,
+        publisher: { "@id": personId },
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": profilePageId,
+        ...(baseUrl ? { url: baseUrl } : {}),
+        name: seoConfig.title,
+        description: seoConfig.description,
+        dateModified: "2026-12-15",
+        mainEntity: { "@id": personId },
+        isPartOf: { "@id": websiteId },
+      },
+      {
+        "@type": "Service",
+        "@id": serviceId,
+        name: "Full-Stack & AI Systems Engineering",
+        description:
+          "Custom backend systems, scalable application architecture, AI agents, and RAG-powered products for startups and teams.",
+        provider: { "@id": personId },
+        areaServed: "Worldwide",
+        serviceType: [
+          "Backend Systems Engineering",
+          "Application Architecture",
+          "AI-Powered Product Development",
+          "Full-Stack Web Development",
+        ],
+      },
+    ],
   };
 }
