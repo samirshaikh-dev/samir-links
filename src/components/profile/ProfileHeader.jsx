@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function ProfileHeader({ profile }) {
   return (
-    <header className="stagger-section flex flex-col justify-center px-1 py-2 md:col-span-6">
+    <header className="flex flex-col justify-center px-1 py-2">
       <div className="flex items-center gap-4">
         {profile.avatarUrl ? (
           <Image

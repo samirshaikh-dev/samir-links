@@ -1,7 +1,7 @@
 import { getVisibleItems } from "@/lib/links";
 import { LinkCard } from "./LinkCard";
 
-export function LinkSection({ id, title, items, delayMs = 170 }) {
+export function LinkSection({ id, title, items }) {
   const visibleItems = getVisibleItems(items);
   if (visibleItems.length === 0) return null;
 
@@ -13,11 +13,7 @@ export function LinkSection({ id, title, items, delayMs = 170 }) {
         : "sm:grid-cols-3";
 
   return (
-    <section
-      aria-labelledby={title ? `section-${id}` : undefined}
-      className="stagger-section md:col-span-6"
-      style={{ animationDelay: `${delayMs}ms` }}
-    >
+    <section aria-labelledby={title ? `section-${id}` : undefined}>
       {title ? (
         <h2
           id={`section-${id}`}

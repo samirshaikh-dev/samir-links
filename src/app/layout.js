@@ -1,5 +1,7 @@
 import "./globals.css";
 import { StickyFooter } from "@/components/layout/StickyFooter";
+import { MotionProvider } from "@/components/motion/MotionReveal";
+import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { siteConfig } from "@/config/site";
 import { buildSiteMetadata } from "@/lib/metadata";
 import { buildPersonJsonLd } from "@/lib/seo";
@@ -16,8 +18,11 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {children}
-        <StickyFooter config={siteConfig.stickyFooter} />
+        <SmoothScroll />
+        <MotionProvider>
+          {children}
+          <StickyFooter config={siteConfig.stickyFooter} />
+        </MotionProvider>
       </body>
     </html>
   );

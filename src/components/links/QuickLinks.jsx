@@ -6,11 +6,7 @@ export function QuickLinks({ links }) {
   if (visibleLinks.length === 0) return null;
 
   return (
-    <section
-      aria-label="Quick links"
-      className="stagger-section md:col-span-6"
-      style={{ animationDelay: "90ms" }}
-    >
+    <section aria-label="Quick links">
       <ul className="grid h-full grid-cols-2 gap-3">
         {visibleLinks.map((item) => (
           <li key={item.id} className="flex">

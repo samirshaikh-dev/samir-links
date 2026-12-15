@@ -11,8 +11,7 @@ export function PrimaryCta({ cta }) {
     <section
       id="primary-cta"
       aria-label="Start a project"
-      className="bento-card stagger-section flex flex-col justify-between gap-4 rounded-[20px] p-5 md:col-span-6"
-      style={{ animationDelay: "50ms" }}
+      className="bento-card flex flex-col justify-between gap-4 rounded-[20px] p-5"
     >
       <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
         {cta.prompt ? (
