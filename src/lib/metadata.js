@@ -13,6 +13,11 @@ export function buildSiteMetadata(config) {
     description,
     ...(seo?.keywords?.length ? { keywords: seo.keywords } : {}),
     ...(seo?.verification ? { verification: seo.verification } : {}),
+    icons: {
+      icon: "/logo.png",
+      shortcut: "/logo.png",
+      apple: "/logo.png",
+    },
     alternates: {
       canonical: "/",
     },

@@ -32,7 +32,7 @@ export const seoConfig = {
   title: "Samir Shaikh — Full-Stack Engineer & AI Systems Architect",
   description:
     "I build software that solves real problems. Full-Stack Engineer focused on backend systems, application architecture, and AI-powered products.",
-  ogImage: "",
+  ogImage: "/logo.png",
   verification: GOOGLE_SEARCH_CONSOLE_KEY
     ? { google: GOOGLE_SEARCH_CONSOLE_KEY }
     : undefined,
