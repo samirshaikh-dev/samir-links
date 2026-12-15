@@ -3,12 +3,11 @@ import { LinkSection } from "@/components/links/LinkSection";
 import { PrimaryCta } from "@/components/links/PrimaryCta";
 import { QuickLinks } from "@/components/links/QuickLinks";
 import { ProfileHeader } from "@/components/profile/ProfileHeader";
-import { SocialRow } from "@/components/socials/SocialRow";
 import { siteConfig } from "@/config/site";
 
 export default function HomePage() {
   return (
-    <main className="mx-auto grid w-full max-w-[480px] flex-1 grid-cols-1 gap-4 px-5 pb-10 pt-8 sm:pt-12 md:max-w-[780px] md:grid-cols-6 md:pt-14">
+    <main className="mx-auto grid w-full max-w-[480px] flex-1 grid-cols-1 gap-4 px-5 pb-12 pt-8 sm:pt-12 md:max-w-[780px] md:grid-cols-6 md:pt-14">
       <ProfileHeader profile={siteConfig.profile} />
 
       <PrimaryCta cta={siteConfig.primaryCta} />
@@ -21,8 +20,6 @@ export default function HomePage() {
         items={siteConfig.moreLinks.items}
         delayMs={130}
       />
-
-      <SocialRow socials={siteConfig.socials} />
 
       <Footer
         name={siteConfig.profile.name}

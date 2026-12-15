@@ -20,7 +20,7 @@ export function LinkCard({ link }) {
             {link.label}
           </span>
           {subtitle ? (
-            <span className="mt-0.5 truncate text-[14px] leading-snug text-[var(--muted)]">
+            <span className="mt-0.5 text-[14px] leading-snug text-[var(--muted)]">
               {subtitle}
             </span>
           ) : null}

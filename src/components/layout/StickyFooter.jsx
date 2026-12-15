@@ -17,22 +17,25 @@ export function StickyFooter({ config }) {
       aria-label="Quick contact actions"
     >
       <div className="sticky-footer-inner">
-        {config.buttons.map((button) => (
-          <a
-            key={button.id}
-            {...getLinkProps(button.url)}
-            aria-label={button.ariaLabel || button.label}
-            className={`sticky-footer-btn${button.id === "email" ? " sticky-footer-btn--gold" : ""}`}
-            style={{
-              background: button.backgroundColor,
-              borderColor: button.borderColor,
-              color: button.textColor,
-            }}
-          >
-            <SiteIcon name={button.icon} className="sticky-footer-icon" />
-            <span className="sticky-footer-label">{button.label}</span>
-          </a>
-        ))}
+        {config.buttons.map((button) => {
+          const isPrimary = button.variant === "primary" || button.id === "whatsapp";
+          return (
+            <a
+              key={button.id}
+              {...getLinkProps(button.url)}
+              aria-label={button.ariaLabel || button.label}
+              className={`sticky-footer-btn${isPrimary ? " sticky-footer-btn--gold" : ""}`}
+              style={{
+                background: button.backgroundColor,
+                borderColor: button.borderColor,
+                color: button.textColor,
+              }}
+            >
+              <SiteIcon name={button.icon} className="sticky-footer-icon" />
+              <span className="sticky-footer-label">{button.label}</span>
+            </a>
+          );
+        })}
       </div>
     </div>
   );
