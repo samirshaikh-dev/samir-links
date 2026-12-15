@@ -5,9 +5,10 @@
   --surface: rgba(74, 12, 23, 0.62);
   --surface-subtle: rgba(90, 15, 27, 0.75);
   --ink: #fff8ec;
-  --muted: #dec7a4;
+  --muted: #f0dec2;
   --line: rgba(212, 175, 55, 0.28);
-  --line-hover: rgba(245, 208, 97, 0.55);
+  --line-hover: rgba(245, 208, 97, 0.62);
+  --line-ghost: rgba(245, 208, 97, 0.45);
   --accent: #e5b842;
   --accent-hover: #f5d061;
   --accent-ink: #3b0811;
@@ -91,13 +92,24 @@ button:focus-visible {
   transition-duration: 100ms;
 }
 
+@keyframes cta-glow {
+  0%,
+  100% {
+    box-shadow: 0 6px 22px rgba(212, 161, 42, 0.34), 0 0 0 0 rgba(245, 208, 97, 0.22), inset 0 1px 0 rgba(255, 250, 220, 0.55);
+  }
+  50% {
+    box-shadow: 0 8px 28px rgba(245, 208, 97, 0.48), 0 0 0 4px rgba(245, 208, 97, 0.1), inset 0 1px 0 rgba(255, 250, 220, 0.65);
+  }
+}
+
 .cta-primary {
   background: linear-gradient(135deg, #f5d061 0%, #d4a12a 100%);
-  border: 1px solid rgba(255, 238, 173, 0.55);
+  border: 1px solid rgba(255, 238, 173, 0.6);
   transition: transform 150ms cubic-bezier(0.2, 0.8, 0.2, 1),
     filter 150ms ease,
     box-shadow 150ms ease;
   box-shadow: var(--shadow-cta);
+  animation: cta-glow 3.2s ease-in-out infinite;
 }
 
 @media (hover: hover) {

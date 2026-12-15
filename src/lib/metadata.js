@@ -4,7 +4,8 @@
 export function buildSiteMetadata(config) {
   const { seo, siteUrl, profile } = config;
   const title = seo?.title || `${profile.name} — Links`;
-  const description = seo?.description || profile.bio;
+  const description = seo?.description || profile.valueProposition;
+  const customImages = seo?.ogImage ? [{ url: seo.ogImage }] : undefined;
 
   return {
     metadataBase: new URL(siteUrl),
@@ -19,13 +20,13 @@ export function buildSiteMetadata(config) {
       url: siteUrl,
       siteName: profile.name,
       type: "website",
-      images: seo?.ogImage ? [{ url: seo.ogImage }] : [],
+      ...(customImages ? { images: customImages } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: seo?.ogImage ? [seo.ogImage] : [],
+      ...(seo?.ogImage ? { images: [seo.ogImage] } : {}),
     },
   };
 }

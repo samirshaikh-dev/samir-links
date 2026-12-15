@@ -2,12 +2,14 @@ import {
   ArrowUpRight,
   BookOpen,
   Calendar,
+  Clock,
   FileText,
   Globe,
   Layers,
   Mail,
   MessageSquare,
   Phone,
+  Sparkles,
 } from "lucide-react";
 
 function GitHubIcon({ className = "h-5 w-5" }) {
@@ -69,6 +71,7 @@ const ICON_MAP = {
   "arrow-up-right": ArrowUpRight,
   "book-open": BookOpen,
   calendar: Calendar,
+  clock: Clock,
   email: Mail,
   "file-text": FileText,
   github: GitHubIcon,
@@ -77,6 +80,7 @@ const ICON_MAP = {
   linkedin: LinkedInIcon,
   "message-square": MessageSquare,
   phone: Phone,
+  sparkles: Sparkles,
   whatsapp: WhatsAppIcon,
 };
 

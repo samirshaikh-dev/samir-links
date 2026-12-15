@@ -20,17 +20,16 @@ export function LinkCard({ link }) {
             {link.label}
           </span>
           {subtitle ? (
-            <span className="mt-0.5 truncate text-[13px] leading-snug text-[var(--muted)]">
+            <span className="mt-0.5 truncate text-[14px] leading-snug text-[var(--muted)]">
               {subtitle}
             </span>
           ) : null}
         </span>
       </span>
 
-      <SiteIcon
-        name="arrow-up-right"
-        className="h-4 w-4 shrink-0 text-[var(--muted)] transition-transform duration-150 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--ink)]"
-      />
+      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--bg)]/40 text-[var(--muted)] transition-all duration-150 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:border-[var(--line-hover)] group-hover:text-[var(--ink)]">
+        <SiteIcon name="arrow-up-right" className="h-4 w-4" />
+      </span>
     </a>
   );
 }

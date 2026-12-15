@@ -14,14 +14,17 @@ export const siteConfig = {
 
   profile: {
     name: "Samir Shaikh",
-    initials: "S",
+    initials: "SS",
+    avatarUrl: "", // Optional: drop a photo into /public/images/avatar.jpg and set "/images/avatar.jpg"
     title: "AI Backend Engineer & Full Stack Developer",
-    valueProposition: "I build AI agents, RAG systems and scalable backends.",
+    valueProposition:
+      "I build AI agents, RAG systems & scalable backends for startups.",
+    proofPoint: "3+ production AI systems shipped · Python, Next.js & LangGraph",
   },
 
   primaryCta: {
-    eyebrow: "Start a project",
-    note: "Fastest reply on WhatsApp",
+    prompt: "Have a project? Fastest reply on WhatsApp.",
+    responsePromise: "Usually replies within a few hours",
     label: "Let's talk on WhatsApp",
     url: WHATSAPP_CTA_URL,
     icon: "whatsapp",
@@ -69,9 +72,9 @@ export const siteConfig = {
         label: "Email",
         ariaLabel: "Email Samir Shaikh",
         icon: "email",
-        backgroundColor: "linear-gradient(135deg, #F5D061 0%, #D4A12A 100%)",
-        borderColor: "rgba(255, 238, 173, 0.65)",
-        textColor: "#4A0B15",
+        backgroundColor: "rgba(122, 22, 38, 0.72)",
+        borderColor: "rgba(245, 208, 97, 0.42)",
+        textColor: "#FFF8EC",
         url: "mailto:shaikh.samir.work@gmail.com",
       },
     ],
@@ -94,36 +97,41 @@ export const siteConfig = {
       icon: "file-text",
       visible: true,
     },
+    {
+      id: "github",
+      label: "GitHub",
+      subtitle: "@samirshaikh-dev",
+      url: "https://github.com/samirshaikh-dev",
+      icon: "github",
+      visible: true,
+    },
+    {
+      id: "linkedin",
+      label: "LinkedIn",
+      subtitle: "/in/samirshaikh-dev",
+      url: "https://www.linkedin.com/in/samirshaikh-dev/",
+      icon: "linkedin",
+      visible: true,
+    },
   ],
 
   moreLinks: {
-    title: "More Links",
+    title: "Writing",
     items: [
       {
-        id: "linkedin",
-        label: "LinkedIn",
-        description: "/in/samirshaikh-dev",
-        url: "https://www.linkedin.com/in/samirshaikh-dev/",
-        icon: "linkedin",
-        visible: true,
-      },
-      {
-        id: "github",
-        label: "GitHub",
-        description: "@samirshaikh-dev",
-        url: "https://github.com/samirshaikh-dev",
-        icon: "github",
-        visible: true,
-      },
-      {
         id: "blog",
-        label: "Blog",
-        description: "Engineering notes",
+        label: "Engineering Notes",
+        description: "Articles on AI agents, RAG & backend architecture",
         url: "https://samir-portfolio-dev.vercel.app/blog",
         icon: "book-open",
         visible: true,
       },
     ],
+  },
+
+  footer: {
+    location: "India · Remote worldwide",
+    year: 2026,
   },
 
   socials: [
@@ -164,7 +172,7 @@ export const siteConfig = {
   seo: {
     title: "Samir Shaikh — AI Backend Engineer & Full Stack Developer",
     description:
-      "I build AI agents, RAG systems and scalable backends. Explore my portfolio, résumé, and direct contact links.",
-    ogImage: "/images/og-image.svg",
+      "I build AI agents, RAG systems & scalable backends for startups. Explore my portfolio, résumé, and direct contact links.",
+    ogImage: "",
   },
 };
