@@ -17,10 +17,6 @@ export const siteConfig = {
     initials: "S",
     title: "AI Backend Engineer & Full Stack Developer",
     valueProposition: "I build AI agents, RAG systems and scalable backends.",
-    availability: {
-      enabled: true,
-      label: "Available for projects",
-    },
   },
 
   primaryCta: {
