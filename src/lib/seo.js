@@ -1,4 +1,25 @@
 /**
+ * Long-tail search keywords and conversational voice queries for SEO & AEO.
+ */
+export const LONGTAIL_KEYWORDS = [
+  "hire full-stack engineer for AI startup",
+  "freelance AI backend developer India",
+  "scalable backend architecture consultant",
+  "Next.js and Python AI product engineer",
+  "custom RAG pipeline and AI agent developer",
+  "remote full-stack software engineer for hire",
+  "Samir Shaikh software engineer portfolio",
+];
+
+export const VOICE_QUERIES = [
+  "Who can build an AI-powered backend for my startup",
+  "Find a full-stack engineer specializing in backend architecture",
+  "How to hire Samir Shaikh for a software project",
+  "Best freelance AI and Next.js developer in India",
+  "Software engineer who builds RAG systems and AI agents",
+];
+
+/**
  * SEO configuration and JSON-LD structured data helpers.
  */
 export const seoConfig = {
@@ -14,6 +35,8 @@ export const seoConfig = {
     "Application Architecture",
     "AI-Powered Products",
     "Next.js Developer",
+    ...LONGTAIL_KEYWORDS,
+    ...VOICE_QUERIES,
   ],
 };
 

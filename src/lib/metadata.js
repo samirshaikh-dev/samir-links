@@ -11,6 +11,7 @@ export function buildSiteMetadata(config) {
     metadataBase: new URL(siteUrl),
     title,
     description,
+    ...(seo?.keywords?.length ? { keywords: seo.keywords } : {}),
     alternates: {
       canonical: "/",
     },
