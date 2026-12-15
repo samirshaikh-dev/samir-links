@@ -41,15 +41,17 @@ export const siteConfig = {
 
   stickyFooter: {
     enabled: true,
-    backgroundColor: "#5A0F1B",
+    backgroundColor: "rgba(90, 15, 27, 0.82)",
+    borderColor: "rgba(212, 175, 55, 0.35)",
     buttons: [
       {
         id: "call",
         label: "Call",
         ariaLabel: "Call Samir Shaikh",
         icon: "phone",
-        backgroundColor: "#F68B33",
-        textColor: "#FFFFFF",
+        backgroundColor: "rgba(122, 22, 38, 0.72)",
+        borderColor: "rgba(212, 175, 55, 0.38)",
+        textColor: "#FFF8EC",
         url: `tel:+${WHATSAPP_NUMBER}`,
       },
       {
@@ -57,8 +59,9 @@ export const siteConfig = {
         label: "WhatsApp",
         ariaLabel: "Message Samir Shaikh on WhatsApp",
         icon: "whatsapp",
-        backgroundColor: "#0B8F63",
-        textColor: "#FFFFFF",
+        backgroundColor: "rgba(140, 28, 46, 0.78)",
+        borderColor: "rgba(226, 185, 75, 0.55)",
+        textColor: "#FFF8EC",
         url: WHATSAPP_CTA_URL,
       },
       {
@@ -66,8 +69,9 @@ export const siteConfig = {
         label: "Quote",
         ariaLabel: "Request a project quote via email",
         icon: "file-text",
-        backgroundColor: "#FFC20E",
-        textColor: "#5A0F1B",
+        backgroundColor: "linear-gradient(135deg, #F5D061 0%, #D4A12A 100%)",
+        borderColor: "rgba(255, 238, 173, 0.65)",
+        textColor: "#4A0B15",
         url: "mailto:shaikh.samir.work@gmail.com?subject=Project%20Quote%20Request",
       },
     ],

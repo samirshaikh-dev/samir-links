@@ -8,8 +8,8 @@
 
 | Topic | Decision |
 |---|---|
-| Theme | **Light only. No black or dark theme.** |
-| Look | Warm ivory background, white cards, deep ink text, one accent colour |
+| Theme | **Dark maroon & champagne gold glassmorphism.** |
+| Look | Deep velvety maroon background with radial ambient depth, frosted-glass maroon cards, warm ivory text, champagne gold borders and accent |
 | Primary audience | Clients and founders (freelance). Recruiters are the secondary audience. *(Default until confirmed.)* |
 | Primary action | WhatsApp with a prefilled message |
 | Layout | Single centred column, mobile-first |
@@ -18,22 +18,23 @@
 
 | Token | Value | Use |
 |---|---|---|
-| `--bg` | `#FAF8F5` | Page background (warm ivory) |
-| `--surface` | `#FFFFFF` | Cards and link buttons |
-| `--ink` | `#14151A` | Headings and primary text |
-| `--muted` | `#6B6F7B` | Secondary text and descriptions |
-| `--line` | `#ECE8E1` | Hairline borders |
-| `--accent` | `#4F46E5` | Primary CTA (indigo), one use per screen |
-| `--accent-ink` | `#FFFFFF` | Text on accent |
-| `--accent-soft` | `#EEF0FF` | Accent tint for badges and hover |
-| `--success` | `#16A34A` | Availability dot |
+| `--bg` | `#26070D` | Page background (deep maroon with radial gold/burgundy ambient gradients) |
+| `--surface` | `rgba(74, 12, 23, 0.62)` | Frosted-glass cards and secondary buttons (`backdrop-filter: blur(16px)`) |
+| `--surface-subtle` | `rgba(90, 15, 27, 0.75)` | Subtle elevated glass surface |
+| `--ink` | `#FFF8EC` | Headings and primary text (warm champagne ivory) |
+| `--muted` | `#DEC7A4` | Secondary text and descriptions (warm muted gold) |
+| `--line` | `rgba(212, 175, 55, 0.28)` | Champagne-gold hairline borders |
+| `--line-hover` | `rgba(245, 208, 97, 0.55)` | Hover/active gold border |
+| `--accent` | `#E5B842` | Primary CTA gold fill (`linear-gradient(135deg, #F5D061 0%, #D4A12A 100%)`) |
+| `--accent-hover` | `#F5D061` | Luminous gold hover state |
+| `--accent-ink` | `#3B0811` | Deep maroon text on gold CTA |
+| `--accent-soft` | `rgba(212, 175, 55, 0.16)` | Soft gold glass tint for icon tiles |
+| `--success` | `#22C55E` | Availability dot |
 
 Rules:
-- The accent is reserved for the main action and small highlights. Everything else stays neutral.
-- Text contrast meets WCAG AA (4.5:1 or better).
-- No gradients, no dark mode. Soft shadows only.
-
-**Alternatives (swap by changing tokens):** cool white + blue (`#2563EB`), or sand + terracotta (`#C2552D`).
+- Gold accent is reserved for the primary CTA, Quote action, icon tiles, and hairline borders.
+- Text contrast meets WCAG AA (4.5:1 or better) against both maroon glass and gold fills.
+- Glassmorphism depth uses `backdrop-filter: blur(16px) saturate(150%)`, dark maroon outer shadows, and subtle top-edge golden inner highlights (`inset 0 1px 0 rgba(255, 224, 150, 0.16)`).
 
 ## 3. Typography
 
@@ -51,7 +52,7 @@ Rules:
 - **Design target:** 360x640 first, then scale up. On desktop the column stays narrow and centred on the ivory background.
 - **Spacing scale:** 4, 8, 12, 16, 24, 32, 48px.
 - **Radius:** 16px for cards and buttons, 999px for pills and avatar.
-- **Borders:** 1px `--line`. Shadow: `0 1px 2px rgba(20,21,26,0.04), 0 8px 24px rgba(20,21,26,0.05)`.
+- **Borders:** 1px `--line`. Glass shadow: `0 8px 32px rgba(15, 2, 5, 0.36), inset 0 1px 0 rgba(255, 224, 150, 0.16)`.
 - **Tap targets:** at least 48px high, with 12px gaps between links.
 
 ## 5. Page Structure (top to bottom)
@@ -78,15 +79,15 @@ Link cap: 7-8 total. Fewer choices get more clicks.
 
 ## 6. Components
 
-**Primary button:** accent fill, white text, 56px high, 16px radius, icon on the left, subtle shadow.
+**Primary button:** gold gradient fill (`#F5D061` to `#D4A12A`), deep maroon text (`#3B0811`), 48px high, 14px radius, icon on the left, golden glass shadow.
 
-**Secondary button:** white fill, 1px line border, ink text.
+**Secondary button:** translucent maroon glass (`--surface`), 1px gold `--line` border, warm ivory text (`--ink`).
 
-**Link card:** white, 1px border, 16px radius, icon (36px tinted square) + label + optional description + right arrow. Hover or press lifts 1px and darkens the border.
+**Link card:** translucent maroon glass (`--surface`), 1px gold `--line` border, `backdrop-filter: blur(16px)`, 16px-20px radius, icon (`--accent-soft` square) + label + optional description + right arrow. Hover lifts 1px and brightens the gold border.
 
 **Availability pill:** `--accent-soft` or light green background, 13px text, pulsing green dot (static for reduced motion).
 
-**Sticky bottom bar (mobile):** appears after the user scrolls past the first CTA. Contains one button: "Let's talk". Hidden when the top CTA is visible.
+**Sticky bottom action bar (`StickyFooter`):** fixed to the bottom on all screen sizes (`z-index: 50`), translucent maroon glass (`rgba(90, 15, 27, 0.82)`), `backdrop-filter: blur(16px) saturate(160%)`, champagne-gold top border, and three equal-width pill buttons (`Call`, `WhatsApp`, `Quote`) centred inside a `max-width: 480px` container. Body includes `110px + env(safe-area-inset-bottom)` bottom padding so content is never covered.
 
 ## 7. Interaction and Motion
 
@@ -111,7 +112,7 @@ Link cap: 7-8 total. Fewer choices get more clicks.
 |---|---|
 | 320-480px | Full-width column, 20px padding |
 | 481-768px | Column stays at 480px, centred |
-| 769px+ | Same column, larger top spacing, background stays ivory |
+| 769px+ | Same column, larger top spacing, background stays deep maroon with ambient radial depth |
 
 ## 10. Accessibility
 
@@ -130,7 +131,5 @@ Link cap: 7-8 total. Fewer choices get more clicks.
 
 ## 12. Open Items
 
-- Confirm the accent: indigo (default), blue or terracotta.
-- Confirm the main audience: clients (default) or recruiters.
-- Provide the avatar photo.
-- Decide whether to show the proof line and the sticky bar.
+- Confirm the final avatar photo.
+- Optional: short proof line text.
