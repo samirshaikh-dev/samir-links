@@ -3,7 +3,7 @@
  */
 export function buildSiteMetadata(config) {
   const { seo, siteUrl, profile } = config;
-  const title = seo?.title || `${profile.name} — Links`;
+  const title = seo?.title || `${profile.name} - Links`;
   const description = seo?.description || profile.valueProposition;
   const customImages = seo?.ogImage ? [{ url: seo.ogImage }] : undefined;
 
