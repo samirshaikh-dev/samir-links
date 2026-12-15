@@ -39,6 +39,40 @@ export const siteConfig = {
     icon: "whatsapp",
   },
 
+  stickyFooter: {
+    enabled: true,
+    backgroundColor: "#5A0F1B",
+    buttons: [
+      {
+        id: "call",
+        label: "Call",
+        ariaLabel: "Call Samir Shaikh",
+        icon: "phone",
+        backgroundColor: "#F68B33",
+        textColor: "#FFFFFF",
+        url: `tel:+${WHATSAPP_NUMBER}`,
+      },
+      {
+        id: "whatsapp",
+        label: "WhatsApp",
+        ariaLabel: "Message Samir Shaikh on WhatsApp",
+        icon: "whatsapp",
+        backgroundColor: "#0B8F63",
+        textColor: "#FFFFFF",
+        url: WHATSAPP_CTA_URL,
+      },
+      {
+        id: "quote",
+        label: "Quote",
+        ariaLabel: "Request a project quote via email",
+        icon: "file-text",
+        backgroundColor: "#FFC20E",
+        textColor: "#5A0F1B",
+        url: "mailto:shaikh.samir.work@gmail.com?subject=Project%20Quote%20Request",
+      },
+    ],
+  },
+
   quickLinks: [
     {
       id: "portfolio",

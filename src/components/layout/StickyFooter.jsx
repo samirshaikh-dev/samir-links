@@ -1,0 +1,35 @@
+import { SiteIcon } from "@/lib/icons";
+import { getLinkProps } from "@/lib/links";
+
+export function StickyFooter({ config }) {
+  if (!config?.enabled || !config.buttons?.length) {
+    return null;
+  }
+
+  return (
+    <div
+      className="sticky-footer-bar"
+      style={{ backgroundColor: config.backgroundColor }}
+      role="region"
+      aria-label="Quick contact actions"
+    >
+      <div className="sticky-footer-inner">
+        {config.buttons.map((button) => (
+          <a
+            key={button.id}
+            {...getLinkProps(button.url)}
+            aria-label={button.ariaLabel || button.label}
+            className="sticky-footer-btn"
+            style={{
+              backgroundColor: button.backgroundColor,
+              color: button.textColor,
+            }}
+          >
+            <SiteIcon name={button.icon} className="sticky-footer-icon" />
+            <span className="sticky-footer-label">{button.label}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -7,6 +7,7 @@ import {
   Layers,
   Mail,
   MessageSquare,
+  Phone,
 } from "lucide-react";
 
 function GitHubIcon({ className = "h-5 w-5" }) {
@@ -75,6 +76,7 @@ const ICON_MAP = {
   layers: Layers,
   linkedin: LinkedInIcon,
   "message-square": MessageSquare,
+  phone: Phone,
   whatsapp: WhatsAppIcon,
 };
 
