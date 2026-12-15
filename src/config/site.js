@@ -35,13 +35,6 @@ export const siteConfig = {
     },
   },
 
-  stickyCta: {
-    enabled: true,
-    label: "Let's talk",
-    url: WHATSAPP_CTA_URL,
-    icon: "whatsapp",
-  },
-
   stickyFooter: {
     enabled: true,
     backgroundColor: "rgba(42, 6, 13, 0.86)",
@@ -128,7 +121,7 @@ export const siteConfig = {
       {
         id: "instagram",
         label: "Instagram",
-        url: "https://www.instagram.com/",
+        url: "https://www.instagram.com/samirshaikh.dev/",
         icon: "instagram",
         visible: true,
       },
@@ -139,44 +132,6 @@ export const siteConfig = {
     location: "India · Remote worldwide",
     year: 2026,
   },
-
-  socials: [
-    {
-      id: "github",
-      label: "GitHub",
-      url: "https://github.com/samirshaikh-dev",
-      icon: "github",
-      visible: true,
-    },
-    {
-      id: "linkedin",
-      label: "LinkedIn",
-      url: "https://www.linkedin.com/in/samirshaikh-dev/",
-      icon: "linkedin",
-      visible: true,
-    },
-    {
-      id: "whatsapp",
-      label: "WhatsApp",
-      url: `https://wa.me/${WHATSAPP_NUMBER}`,
-      icon: "whatsapp",
-      visible: true,
-    },
-    {
-      id: "email",
-      label: "Email",
-      url: "mailto:shaikh.samir.work@gmail.com",
-      icon: "email",
-      visible: true,
-    },
-    {
-      id: "instagram",
-      label: "Instagram",
-      url: "https://www.instagram.com/",
-      icon: "instagram",
-      visible: true,
-    },
-  ],
 
   analytics: {
     vercel: false,

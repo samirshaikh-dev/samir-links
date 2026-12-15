@@ -4,7 +4,7 @@ import { getLinkProps } from "@/lib/links";
 
 export function LinkCard({ link }) {
   const linkProps = getLinkProps(link.url);
-  const subtitle = link.outcome || link.description;
+  const subtitle = link.description;
 
   return (
     <TactileLink

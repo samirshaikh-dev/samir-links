@@ -19,7 +19,7 @@ export function StickyFooter({ config }) {
     >
       <div className="sticky-footer-inner">
         {config.buttons.map((button) => {
-          const isPrimary = button.variant === "primary" || button.id === "whatsapp";
+          const isPrimary = button.variant === "primary";
           return (
             <TactileLink
               key={button.id}
