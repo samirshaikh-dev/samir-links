@@ -72,8 +72,8 @@ Rules:
    - LinkedIn, GitHub, Blog.
 6. **Social icon row**
    - GitHub, LinkedIn, WhatsApp, Email.
-7. **Footer**
-   - Small muted text: name and year.
+7. **Sticky Footer (`StickyFooter`)**
+   - Fixed 3-button action bar (`Call`, `WhatsApp`, `Email`) rendered in `layout.js`.
 
 Link cap: 7-8 total. Fewer choices get more clicks.
 
