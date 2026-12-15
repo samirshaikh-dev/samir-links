@@ -1,3 +1,5 @@
+import { seoConfig } from "@/lib/seo";
+
 /**
  * Single source of truth for site content, links, socials, theme, and SEO.
  * Edit this file to update all visible content without touching component code.
@@ -180,10 +182,5 @@ export const siteConfig = {
     vercel: false,
   },
 
-  seo: {
-    title: "Samir Shaikh — AI Backend Engineer & Full Stack Developer",
-    description:
-      "I build AI agents, RAG systems & scalable backends for startups. Explore my portfolio, résumé, and direct contact links.",
-    ogImage: "",
-  },
+  seo: seoConfig,
 };
