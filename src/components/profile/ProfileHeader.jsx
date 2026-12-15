@@ -37,12 +37,6 @@ export function ProfileHeader({ profile }) {
           {profile.valueProposition}
         </p>
       ) : null}
-
-      {profile.proofPoint ? (
-        <p className="mt-2 text-[14px] font-medium leading-relaxed text-[var(--muted)]">
-          {profile.proofPoint}
-        </p>
-      ) : null}
     </header>
   );
 }

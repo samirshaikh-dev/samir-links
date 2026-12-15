@@ -19,7 +19,6 @@ export const siteConfig = {
     title: "AI Backend Engineer & Full Stack Developer",
     valueProposition:
       "I build AI agents, RAG systems & scalable backends for startups.",
-    proofPoint: "3+ production AI systems shipped · Python, Next.js & LangGraph",
   },
 
   primaryCta: {

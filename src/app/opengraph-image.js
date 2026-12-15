@@ -79,7 +79,7 @@ export default function OpenGraphImage() {
             color: "#f0dec2",
           }}
         >
-          <span>{profile.proofPoint}</span>
+          <span>{siteConfig.siteUrl.replace("https://", "")}</span>
           <span
             style={{
               backgroundColor: "#e5b842",
