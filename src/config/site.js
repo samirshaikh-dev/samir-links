@@ -16,9 +16,9 @@ export const siteConfig = {
     name: "Samir Shaikh",
     initials: "SS",
     avatarUrl: "", // Optional: drop a photo into /public/images/avatar.jpg and set "/images/avatar.jpg"
-    title: "AI Backend Engineer & Full Stack Developer",
+    title: "I build software that solves real problems.",
     valueProposition:
-      "I build AI agents, RAG systems & scalable backends for startups.",
+      "Full-Stack Engineer focused on backend systems, application architecture and AI-powered products.",
   },
 
   primaryCta: {
