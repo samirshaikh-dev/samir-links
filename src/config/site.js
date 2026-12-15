@@ -86,7 +86,6 @@ export const siteConfig = {
     {
       id: "portfolio",
       label: "Portfolio",
-      subtitle: "Case studies & work",
       url: "https://samir-portfolio-dev.vercel.app",
       icon: "globe",
       featured: true,
@@ -95,7 +94,6 @@ export const siteConfig = {
     {
       id: "resume",
       label: "Résumé",
-      subtitle: "Experience & stack",
       url: "https://drive.google.com/file/d/1XNNQZJmrzxvNIhsyFKMKOlQ96MTcQVnv/view?usp=drive_link",
       icon: "file-text",
       visible: true,
@@ -103,7 +101,6 @@ export const siteConfig = {
     {
       id: "github",
       label: "GitHub",
-      subtitle: "@samirshaikh-dev",
       url: "https://github.com/samirshaikh-dev",
       icon: "github",
       visible: true,
@@ -111,7 +108,6 @@ export const siteConfig = {
     {
       id: "linkedin",
       label: "LinkedIn",
-      subtitle: "/in/samirshaikh-dev",
       url: "https://www.linkedin.com/in/samirshaikh-dev/",
       icon: "linkedin",
       visible: true,
@@ -124,7 +120,7 @@ export const siteConfig = {
       {
         id: "blog",
         label: "Engineering Notes",
-        description: "AI agents, RAG & backends",
+        // description: "AI agents, RAG & backends",
         url: "https://samir-portfolio-dev.vercel.app/blog",
         icon: "book-open",
         visible: true,
