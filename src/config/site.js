@@ -1,4 +1,4 @@
-import { seoConfig } from "@/lib/seo";
+import { seoConfig, SITE_URL } from "@/lib/seo";
 
 /**
  * Single source of truth for site content, links, socials, theme, and SEO.
@@ -12,7 +12,7 @@ const WHATSAPP_CTA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURICompo
 )}`;
 
 export const siteConfig = {
-  siteUrl: "https://samir-links.vercel.app",
+  siteUrl: SITE_URL,
 
   profile: {
     name: "Samir Shaikh",

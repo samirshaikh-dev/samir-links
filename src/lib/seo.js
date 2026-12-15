@@ -1,3 +1,9 @@
+export const SITE_URL =
+  process.env.SITE_URL?.trim().replace(/\/+$/, "") || "";
+
+export const GOOGLE_SEARCH_CONSOLE_KEY =
+  process.env.GOOGLE_SEARCH_CONSOLE_KEY?.trim() || "";
+
 /**
  * Long-tail search keywords and conversational voice queries for SEO & AEO.
  */
@@ -27,6 +33,9 @@ export const seoConfig = {
   description:
     "I build software that solves real problems. Full-Stack Engineer focused on backend systems, application architecture, and AI-powered products.",
   ogImage: "",
+  verification: GOOGLE_SEARCH_CONSOLE_KEY
+    ? { google: GOOGLE_SEARCH_CONSOLE_KEY }
+    : undefined,
   keywords: [
     "Samir Shaikh",
     "Full-Stack Engineer",

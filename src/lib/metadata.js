@@ -8,17 +8,18 @@ export function buildSiteMetadata(config) {
   const customImages = seo?.ogImage ? [{ url: seo.ogImage }] : undefined;
 
   return {
-    metadataBase: new URL(siteUrl),
+    ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
     title,
     description,
     ...(seo?.keywords?.length ? { keywords: seo.keywords } : {}),
+    ...(seo?.verification ? { verification: seo.verification } : {}),
     alternates: {
       canonical: "/",
     },
     openGraph: {
       title,
       description,
-      url: siteUrl,
+      ...(siteUrl ? { url: siteUrl } : {}),
       siteName: profile.name,
       type: "website",
       ...(customImages ? { images: customImages } : {}),
