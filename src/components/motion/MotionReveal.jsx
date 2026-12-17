@@ -9,22 +9,19 @@ const listVariants = {
   visible: (delayChildren = 0) => ({
     transition: {
       delayChildren,
-      staggerChildren: 0.065,
+      staggerChildren: 0.04,
     },
   }),
 };
 
 const cardVariants = {
-  hidden: { opacity: 0, y: 12, scale: 0.96 },
+  hidden: { opacity: 0, y: 6 },
   visible: {
     opacity: 1,
     y: 0,
-    scale: 1,
     transition: {
-      type: "spring",
-      stiffness: 420,
-      damping: 28,
-      mass: 0.8,
+      duration: 0.2,
+      ease: EASE_OUT,
     },
   },
 };
@@ -36,10 +33,10 @@ export function MotionProvider({ children }) {
 export function FadeUp({ children, delay = 0, className = "" }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 10 }}
+      initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{
-        duration: 0.3,
+        duration: 0.2,
         delay,
         ease: EASE_OUT,
       }}
@@ -76,9 +73,8 @@ export function TactileLink({ children, className = "", ...props }) {
   return (
     <motion.a
       {...props}
-      whileHover={{ y: -2, scale: 1.01 }}
-      whileTap={{ scale: 0.97 }}
-      transition={{ type: "spring", stiffness: 520, damping: 28 }}
+      whileTap={{ scale: 0.99 }}
+      transition={{ duration: 0.1 }}
       className={className}
     >
       {children}

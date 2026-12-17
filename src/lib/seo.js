@@ -80,7 +80,7 @@ export function buildSeoGraphJsonLd(config) {
         ...(baseUrl ? { url: baseUrl } : {}),
         ...(baseUrl ? { image: `${baseUrl}/logo.png` } : {}),
         jobTitle: "Full-Stack Engineer",
-        description: profile.valueProposition || seoConfig.description,
+        description: seoConfig.description || profile.title,
         ...(email ? { email } : {}),
         knowsAbout: [
           "Backend Systems",

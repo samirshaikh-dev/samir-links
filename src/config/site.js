@@ -19,8 +19,6 @@ export const siteConfig = {
     initials: "SS",
     avatarUrl: "", // Optional: drop a photo into /public/images/avatar.jpg and set "/images/avatar.jpg"
     title: "I build software that solves real problems.",
-    valueProposition:
-      "Full-Stack Engineer focused on backend systems, application architecture and AI-powered products.",
   },
 
   primaryCta: {
@@ -37,8 +35,6 @@ export const siteConfig = {
 
   stickyFooter: {
     enabled: true,
-    backgroundColor: "rgba(42, 6, 13, 0.86)",
-    borderColor: "rgba(226, 185, 75, 0.38)",
     buttons: [
       {
         id: "call",
@@ -46,9 +42,6 @@ export const siteConfig = {
         ariaLabel: "Call Samir Shaikh",
         icon: "phone",
         variant: "secondary",
-        backgroundColor: "rgba(90, 15, 27, 0.72)",
-        borderColor: "rgba(245, 208, 97, 0.45)",
-        textColor: "#FFF8EC",
         url: `tel:+${WHATSAPP_NUMBER}`,
       },
       {
@@ -57,9 +50,6 @@ export const siteConfig = {
         ariaLabel: "Message Samir Shaikh on WhatsApp",
         icon: "whatsapp",
         variant: "primary",
-        backgroundColor: "linear-gradient(135deg, #F5D061 0%, #D4A12A 100%)",
-        borderColor: "rgba(255, 238, 173, 0.65)",
-        textColor: "#3B0811",
         url: WHATSAPP_CTA_URL,
       },
       {
@@ -68,9 +58,6 @@ export const siteConfig = {
         ariaLabel: "Email Samir Shaikh",
         icon: "email",
         variant: "secondary",
-        backgroundColor: "rgba(90, 15, 27, 0.72)",
-        borderColor: "rgba(245, 208, 97, 0.45)",
-        textColor: "#FFF8EC",
         url: "mailto:shaikh.samir.work@gmail.com",
       },
     ],

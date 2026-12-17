@@ -22,7 +22,7 @@ export function LinkSection({ id, title, items, delay = 0.34 }) {
         <FadeUp delay={delay - 0.04}>
           <h2
             id={`section-${id}`}
-            className="mb-3 text-[13px] font-semibold uppercase tracking-[0.08em] text-[var(--muted)] md:whitespace-nowrap"
+            className="mb-3 font-mono text-xs font-medium uppercase tracking-[0.08em] text-text-muted md:whitespace-nowrap"
           >
             {title}
           </h2>

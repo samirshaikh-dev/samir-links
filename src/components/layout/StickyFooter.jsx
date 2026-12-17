@@ -10,10 +10,6 @@ export function StickyFooter({ config }) {
   return (
     <div
       className="sticky-footer-bar"
-      style={{
-        backgroundColor: config.backgroundColor,
-        borderTopColor: config.borderColor,
-      }}
       role="region"
       aria-label="Quick contact actions"
     >
@@ -25,12 +21,7 @@ export function StickyFooter({ config }) {
               key={button.id}
               {...getLinkProps(button.url)}
               aria-label={button.ariaLabel || button.label}
-              className={`sticky-footer-btn${isPrimary ? " sticky-footer-btn--gold cta-primary" : ""}`}
-              style={{
-                background: button.backgroundColor,
-                borderColor: button.borderColor,
-                color: button.textColor,
-              }}
+              className={`sticky-footer-btn${isPrimary ? " sticky-footer-btn--primary" : ""}`}
             >
               <SiteIcon name={button.icon} className="sticky-footer-icon" />
               <span className="sticky-footer-label">{button.label}</span>

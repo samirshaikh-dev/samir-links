@@ -7,8 +7,8 @@ export default function manifest() {
     description: siteConfig.seo.description,
     start_url: "/",
     display: "standalone",
-    background_color: "#26070d",
-    theme_color: "#26070d",
+    background_color: "#F7F8F2",
+    theme_color: "#F7F8F2",
     icons: [
       {
         src: "/logo.png",
